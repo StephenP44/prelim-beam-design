@@ -1,0 +1,65 @@
+{
+  "lvl": [
+    {"name": "90x45", "depth_mm": 90, "width_mm": 45},
+    {"name": "130x45", "depth_mm": 130, "width_mm": 45},
+    {"name": "150x45", "depth_mm": 150, "width_mm": 45},
+    {"name": "170x45", "depth_mm": 170, "width_mm": 45},
+    {"name": "200x45", "depth_mm": 200, "width_mm": 45},
+    {"name": "240x45", "depth_mm": 240, "width_mm": 45},
+    {"name": "300x45", "depth_mm": 300, "width_mm": 45},
+    {"name": "360x45", "depth_mm": 360, "width_mm": 45},
+    {"name": "400x45", "depth_mm": 400, "width_mm": 45},
+    {"name": "90x63", "depth_mm": 90, "width_mm": 63},
+    {"name": "130x63", "depth_mm": 130, "width_mm": 63},
+    {"name": "150x63", "depth_mm": 150, "width_mm": 63},
+    {"name": "170x63", "depth_mm": 170, "width_mm": 63},
+    {"name": "200x63", "depth_mm": 200, "width_mm": 63},
+    {"name": "240x63", "depth_mm": 240, "width_mm": 63},
+    {"name": "300x63", "depth_mm": 300, "width_mm": 63},
+    {"name": "360x63", "depth_mm": 360, "width_mm": 63},
+    {"name": "400x63", "depth_mm": 400, "width_mm": 63},
+    {"name": "450x63", "depth_mm": 450, "width_mm": 63},
+    {"name": "300x75", "depth_mm": 300, "width_mm": 75},
+    {"name": "400x75", "depth_mm": 400, "width_mm": 75}
+  ],
+  "pfc": [
+    {"name": "150PFC", "depth_mm": 150},
+    {"name": "180PFC", "depth_mm": 180},
+    {"name": "200PFC", "depth_mm": 200},
+    {"name": "230PFC", "depth_mm": 230},
+    {"name": "250PFC", "depth_mm": 250},
+    {"name": "300PFC", "depth_mm": 300},
+    {"name": "380PFC", "depth_mm": 380}
+  ],
+  "ratios": {
+    "lvl": {
+      "ge63": {
+        "floor_residential": 11.0,
+        "roof_light": 14.0,
+        "roof_heavy_tile": 12.0
+      },
+      "w45": {
+        "floor_residential": 10.0,
+        "roof_light": 13.0,
+        "roof_heavy_tile": 11.5
+      }
+    },
+    "pfc": {
+      "floor_residential": 27.0,
+      "roof_light": 34.0,
+      "roof_heavy_tile": 30.0
+    }
+  },
+  "assumptions": {
+    "tributary_width_m": {
+      "floor_residential": 4.0,
+      "roof_light": 5.0,
+      "roof_heavy_tile": 5.0
+    },
+    "typical_service_load_kpa": {
+      "floor_residential": 2.5,
+      "roof_light": 1.0,
+      "roof_heavy_tile": 1.5
+    }
+  }
+}
